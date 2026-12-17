@@ -2,11 +2,11 @@ Hei! Jeg heter Nicolay og går 2. klasse på Ingeniørvitenskap og IKT ved NTNU 
 
 ## Prosjekter
 
-<img src="https://raw.githubusercontent.com/Nicolaykopaas/T17-Project2/main/docs/img/forside-mork.jpg" alt="Forsiden til Filmsøk" width="300" align="right">
-
 **[Filmsøk](https://github.com/Nicolaykopaas/T17-Project2)** – gruppeprosjekt i webutvikling (IT2810), høst 2026  
 Søk, filtrering og anmeldelser i rundt 190 000 filmer og serier fra IMDb. Vi var fire på gruppa. Jeg var prosjektleder og tok arkitekturen, GraphQL-API-et og en god del av React-koden.  
 React, TypeScript, Apollo Client, GraphQL Yoga, Node.js, PostgreSQL, Vitest, Playwright · [Kjørende versjon](http://it2810-17.idi.ntnu.no/project2/) (krever NTNU-nett eller VPN)
+
+<img src="img/filmsok.jpg" alt="Forsiden til Filmsøk med plakater" width="100%">
 
 <br clear="right">
 
