@@ -28,8 +28,6 @@ Python, pandas, Streamlit · [Live demo](https://anbudsradar.streamlit.app/)
 
 Litt mindre ting: [VisitTrondheim](https://github.com/Nicolaykopaas/visittrondheim) (gåturer i Trondheim sentrum, [demo](https://nicolaykopaas.github.io/visittrondheim/)) og [Byggeradar](https://github.com/Nicolaykopaas/byggeradar).
 
-I flere av egenprosjektene har jeg brukt Claude Code til mye av koden. Det står i README-en til hvert prosjekt.
-
 ## Verktøy jeg har brukt
 
 - **Språk:** Python, TypeScript, JavaScript, Java, SQL, HTML/CSS
