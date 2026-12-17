@@ -1,4 +1,4 @@
-Hei! Jeg heter Nicolay og går 2. klasse på Ingeniørvitenskap og IKT ved NTNU i Trondheim. På fritiden bygger jeg små verktøy og kartapper, mest for å lære.
+Hei! Jeg heter Nicolay og går 2. klasse på Ingeniørvitenskap og IKT ved NTNU i Trondheim.
 
 ## Prosjekter
 
