@@ -10,11 +10,11 @@ React, TypeScript, Apollo Client, GraphQL Yoga, Node.js, PostgreSQL, Vitest, Pla
 
 <br clear="right">
 
-<img src="https://raw.githubusercontent.com/Nicolaykopaas/randonee-ruteplanlegger/main/docs/oversikt.jpg" alt="Rutene i Romsdal på flyfoto" width="300" align="right">
-
 **[Randonee-ruteplanlegger](https://github.com/Nicolaykopaas/randonee-ruteplanlegger)**  
 Kartapp for toppturer på ski i Romsdal. Rutene til 34 topper er beregnet fra terrengmodellen, der alt brattere enn 30° er sperret. Appen henter skredvarsel fra NVE og vær fra MET.  
 JavaScript, ArcGIS Maps SDK, ArcGIS Online · [Live demo](https://nicolaykopaas.github.io/randonee-ruteplanlegger/app/)
+
+<a href="https://nicolaykopaas.github.io/randonee-ruteplanlegger/app/"><img src="https://raw.githubusercontent.com/Nicolaykopaas/randonee-ruteplanlegger/main/docs/terreng-3d.jpg" alt="Rutene i Romsdal tegnet i 3D over terreng og flyfoto" width="100%"></a>
 
 <br clear="right">
 
